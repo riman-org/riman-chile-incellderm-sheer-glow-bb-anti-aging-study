@@ -860,5 +860,9 @@
       ],
       "conclusion": "L'INCELLDERM Sheer Glow BB démontre un attrait fondamental fort sur le marché chilien, notamment en matière d'hydratation, de sécurité et d'efficacité éclaircissante. Cependant, le NPS négatif et l'incidence élevée de barrières liées à la teinte indiquent que l'adéquation produit-marché est actuellement sous-optimale. Le succès dépend de l'abord du « doute sur l'efficacité » par des récits cliniques rigoureux et de l'élargissement du portefeuille de teintes pour correspondre au paysage complexe des carnations chiliennes. En tirant parti des taux de soutien élevés parmi les professionnels esthétiques B2B et les consommateurs aisés, RIMAN peut positionner ce produit non seulement comme un maquillage couvrant, mais comme une alternative riche en peptides validée scientifiquement au rétinol pour les peaux photo-vieillies."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
