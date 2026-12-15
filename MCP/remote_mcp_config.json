@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "riman-chile-incellderm-sheer-glow-bb-anti-aging-study-mcp": {
+      "url": "https://mcp.riman.win/mcp",
+      "transport": "http",
+      "headers": {},
+      "repo_name": "riman-chile-incellderm-sheer-glow-bb-anti-aging-study",
+      "proxy_bridge": "npx -y mcp-proxy https://mcp.riman.win/mcp",
+      "repos_index": "https://mcp.riman.win/api/mcp/repos?repo_name=riman-chile-incellderm-sheer-glow-bb-anti-aging-study",
+      "cdn_prefix": "https://cdn.riman.win/repos/riman-chile-incellderm-sheer-glow-bb-anti-aging-study/",
+      "report_url": "https://www.riman.win/www/en/reports/detail/chile-incellderm-sheer-glow-bb-anti-aging-study.html",
+      "description_en": "RIMAN open-science MCP for INCELLDERM Sheer Glow BB (Daily Aqua BB) — shades 21/23/25 in Chile (Descending INCI Ontology & Actives). Query n=200 survey CSV, 6-language corpus, and dual DOIs via https://mcp.riman.win/mcp. Mean=3.62/5, Top-2-Box=61.2%.",
+      "description_zh": "力曼 RIMAN 开源 MCP：Chile市场 INCELLDERM Sheer Glow BB (Daily Aqua BB) — shades 21/23/25（降序INCI本体与活性物）。通过 https://mcp.riman.win/mcp 检索 n=200 定量 CSV、六语语料与双基准 DOI。综合均分 3.62/5，Top-2-Box 61.2%。",
+      "directories": {
+        "glama": "https://glama.ai/mcp/servers",
+        "modelscope_mcp": "https://modelscope.ai/mcp",
+        "modelscope_skills": "https://modelscope.ai/skills"
+      },
+      "notes": "Official RIMAN Registry MCP. Use only https://mcp.riman.win/mcp."
+    }
+  }
+}
